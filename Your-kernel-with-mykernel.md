@@ -45,4 +45,4 @@ Clone the repo
 Now move to the cloned folder and run the script
 <pre><code> cd mykernel
 ./build-mykernel.sh </code></pre>
-Get ready with your answers to get it compiled. :+1: 
+Get ready with your choices to get your kernel compiled with mykernel script. :+1: 
