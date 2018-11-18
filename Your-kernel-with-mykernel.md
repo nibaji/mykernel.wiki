@@ -53,3 +53,5 @@ Now move to the cloned folder and run the script
 
 
 Get ready with your choices to get your kernel compiled with mykernel script. :+1: 
+
+***
